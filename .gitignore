@@ -1,0 +1,7 @@
+/target
+# Device credentials, firmware images and snapshots never belong here.
+.env
+*.env
+*.cred
+*.bin
+*.jpg
